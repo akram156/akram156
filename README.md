@@ -3,7 +3,7 @@
 # Hi there, I'm Akram Benchouche 👋
 
 **Full-Stack Web, Mobile App & Machine Learning Engineer**  
-3rd-Year AI Engineering Student at **ENSIA** 🇩🇿 | **2nd Place** — TECHNOCRAFT Hackathon (2026)
+3rd-Year AI Engineering Student at **ENSIA** 🇩🇿 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/)
 [![Email](https://img.shields.io/badge/Email-akrambenchouche240%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akrambenchouche240@gmail.com)
