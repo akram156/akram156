@@ -73,18 +73,5 @@
 
 ---
 
-### 📊 GitHub Stats & Activity
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=akram156&show_icons=true&theme=radical&hide_border=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akram156&layout=compact&theme=radical&hide_border=true" height="160" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=akram156&theme=radical&hide_border=true" height="160" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=akram156&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1" />
-</div>
-
 <!-- Animated Colorful Footer Wave -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" />
