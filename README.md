@@ -42,6 +42,8 @@
 
 - NumPy
 - Pandas
+- sklearn
+- matplotlib
 
 **Tools**
 
